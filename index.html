@@ -6,10 +6,10 @@
   <title>Muhammad Danish — Software Development Portfolio</title>
   <meta name="description" content="Portfolio of Muhammad Danish Bin Ahmad Isah Hilmi — Computer Science (Software Development) undergraduate at UTeM, building practical web, Laravel, PHP, C++, and ERP solutions." />
 
-  <!-- Editorial Typography: Instrument Serif + DM Sans + JetBrains Mono -->
+  <!-- Clean Modern Typography: Plus Jakarta Sans + DM Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN (works directly on GitHub Pages without external CSS build files) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,26 +19,26 @@
       theme: {
         extend: {
           fontFamily: {
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            serif: ['"Plus Jakarta Sans"', '"DM Sans"', 'system-ui', 'sans-serif'],
             sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
           },
           colors: {
             paper: {
-              DEFAULT: '#F6F4EF',
-              card: '#FDFCF9',
-              alt: '#EFECE4',
-              border: '#DFDAD0',
+              DEFAULT: '#F4F7F5',
+              card: '#FCFDFC',
+              alt: '#E7EFEA',
+              border: '#D3DFD8',
             },
             ink: {
-              DEFAULT: '#121210',
-              card: '#191917',
-              alt: '#151513',
-              border: '#2B2A26',
+              DEFAULT: '#121716',
+              card: '#18201E',
+              alt: '#202A27',
+              border: '#2B3834',
             },
             accent: {
-              DEFAULT: '#B84A27',
-              dark: '#E07352',
+              DEFAULT: '#3D7060',
+              dark: '#80B8A5',
             },
           },
         },
@@ -91,6 +91,10 @@
       }
     }
 
+    h1, h2, h3 {
+      font-weight: 600;
+    }
+
     @page {
       size: A4 portrait;
       margin: 12mm 14mm;
@@ -112,10 +116,19 @@
         display: none !important;
       }
 
-      html,
+      html:not(.dark),
+      html:not(.dark) body {
+        background: #F4F7F5 !important;
+        color: #121716 !important;
+      }
+
+      html.dark,
+      html.dark body {
+        background: #121716 !important;
+        color: #EBF0EC !important;
+      }
+
       body {
-        background: #ffffff !important;
-        color: #141412 !important;
         font-size: 11px !important;
         line-height: 1.45 !important;
       }
@@ -136,19 +149,19 @@
       }
 
       h1 {
-        font-size: 2.4rem !important;
-        line-height: 1.05 !important;
+        font-size: 2.15rem !important;
+        line-height: 1.1 !important;
       }
 
       h2 {
-        font-size: 1.85rem !important;
-        line-height: 1.1 !important;
+        font-size: 1.55rem !important;
+        line-height: 1.15 !important;
         break-after: avoid;
       }
 
       h3 {
-        font-size: 1.15rem !important;
-        line-height: 1.2 !important;
+        font-size: 1.05rem !important;
+        line-height: 1.25 !important;
         break-after: avoid;
       }
 
@@ -157,8 +170,36 @@
       figure {
         break-inside: avoid !important;
         page-break-inside: avoid !important;
-        background: #ffffff !important;
-        border-color: #dcd7ce !important;
+      }
+
+      html:not(.dark) article,
+      html:not(.dark) aside,
+      html:not(.dark) figure {
+        background: #FCFDFC !important;
+        border-color: #D3DFD8 !important;
+      }
+
+      html.dark article,
+      html.dark aside,
+      html.dark figure {
+        background: #18201E !important;
+        border-color: #2B3834 !important;
+      }
+
+      html:not(.dark) #projects,
+      html:not(.dark) #experience,
+      html:not(.dark) #education,
+      html:not(.dark) #achievements,
+      html:not(.dark) #certifications {
+        border-top: 1px solid #D3DFD8 !important;
+      }
+
+      html.dark #projects,
+      html.dark #experience,
+      html.dark #education,
+      html.dark #achievements,
+      html.dark #certifications {
+        border-top: 1px solid #2B3834 !important;
       }
 
       /* Page 1: Home Hero 2-column editorial layout */
@@ -189,7 +230,6 @@
 
       /* Projects: clean 2-column grid */
       #projects {
-        border-top: 1px solid #dcd7ce !important;
         padding-top: 14px !important;
       }
       #projects > div > div:first-child {
@@ -216,7 +256,6 @@
 
       /* Work Experience: clean stacked header + horizontal logo cards */
       #experience {
-        border-top: 1px solid #dcd7ce !important;
         padding-top: 14px !important;
       }
       #experience .grid.lg\:grid-cols-12 {
@@ -249,7 +288,6 @@
 
       /* Education: clean section + compact 2-up graduation photos */
       #education {
-        border-top: 1px solid #dcd7ce !important;
         padding-top: 14px !important;
       }
       #education .grid.lg\:grid-cols-12 {
@@ -281,7 +319,6 @@
 
       /* Achievements: symmetrical 2x2 grid */
       #achievements {
-        border-top: 1px solid #dcd7ce !important;
         padding-top: 14px !important;
       }
       #achievements .mb-10 {
@@ -306,7 +343,6 @@
 
       /* Certifications: compact IBM + 4x2 Rakyat Digital + 2-col FYP */
       #certifications {
-        border-top: 1px solid #dcd7ce !important;
         padding-top: 14px !important;
       }
       #certifications .mb-10 {
@@ -326,7 +362,10 @@
       #certifications article.lg\:grid-cols-12 > div:first-child {
         height: 148px !important;
         border-bottom: 0 !important;
-        border-right: 1px solid #dcd7ce !important;
+        border-right: 1px solid #D3DFD8 !important;
+      }
+      html.dark #certifications article.lg\:grid-cols-12 > div:first-child {
+        border-right-color: #2B3834 !important;
       }
       #certifications article.lg\:grid-cols-12 > div:last-child {
         padding: 14px !important;
@@ -421,9 +460,23 @@
           Resume
         </a>
 
-        <button id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle Paper / Ink theme" class="inline-flex items-center gap-2 rounded-full border border-paper-border bg-paper-card px-3 py-1.5 font-mono text-xs font-medium text-ink transition hover:border-stone-400 dark:border-ink-border dark:bg-ink-card dark:text-[#F2EFE9] dark:hover:border-stone-600">
-          <span class="h-2 w-2 rounded-full bg-ink dark:bg-[#F2EFE9]" aria-hidden="true"></span>
-          <span id="theme-label">Ink</span>
+        <button id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle light / dark mode" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-paper-border bg-paper-card text-ink transition hover:border-accent/50 hover:text-accent dark:border-ink-border dark:bg-ink-card dark:text-[#EBF0EC] dark:hover:border-accent-dark/50 dark:hover:text-accent-dark">
+          <!-- Moon icon (shown in light mode) -->
+          <svg id="icon-moon" class="h-4 w-4 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Sun icon (shown in dark mode) -->
+          <svg id="icon-sun" class="hidden h-4 w-4 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
         </button>
 
         <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" class="inline-flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-full border border-paper-border bg-paper-card lg:hidden dark:border-ink-border dark:bg-ink-card">
@@ -436,14 +489,14 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-nav" hidden class="border-t border-paper-border bg-paper-card lg:hidden dark:border-ink-border dark:bg-ink-card">
       <div class="mx-auto flex max-w-6xl flex-col divide-y divide-paper-border/70 px-5 py-2 dark:divide-ink-border/70">
-        <a href="#home" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">01 · Home</a>
-        <a href="#projects" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">02 · Projects</a>
-        <a href="#experience" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">03 · Experience</a>
-        <a href="#education" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">04 · Education</a>
-        <a href="#achievements" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">05 · Achievements</a>
-        <a href="#certifications" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">06 · Certifications</a>
-        <a href="#contact" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">07 · References &amp; Contact</a>
-        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="py-3 font-mono text-xs font-medium tracking-wide text-accent dark:text-accent-dark">Resume (PDF) &nearr;</a>
+        <a href="#home" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Home</a>
+        <a href="#projects" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Projects</a>
+        <a href="#experience" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Experience</a>
+        <a href="#education" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Education</a>
+        <a href="#achievements" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Achievements</a>
+        <a href="#certifications" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Certifications</a>
+        <a href="#contact" class="mobile-link py-3 text-sm font-medium text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">Contact</a>
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="py-3 text-sm font-medium text-accent dark:text-accent-dark">Resume (PDF) &nearr;</a>
       </div>
     </div>
   </header>
@@ -548,8 +601,7 @@
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-12 flex flex-col justify-between gap-6 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
           <div>
-            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">01</span>
-            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
+            <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
               Projects
             </h2>
             <p class="mt-3 max-w-xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
@@ -798,9 +850,8 @@
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div class="reveal lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
-            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">02</span>
-            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
-              Work <em class="italic">Experience</em>
+            <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
+              Work Experience
             </h2>
             <p class="mt-4 text-sm leading-relaxed text-stone-600 sm:text-base dark:text-stone-400">
               Hands-on working experience across part-time web development, content moderation, and IT support internship roles.
@@ -889,9 +940,8 @@
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div class="reveal lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
-            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">03</span>
-            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
-              Academic <em class="italic">Background</em>
+            <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
+              Education
             </h2>
             <p class="mt-4 text-sm leading-relaxed text-stone-600 sm:text-base dark:text-stone-400">
               Consistent academic performance from Diploma through Honours Degree in Software Development.
@@ -969,9 +1019,8 @@
     <section id="achievements" data-page="achievements" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="mb-10 border-b border-paper-border/80 pb-6 dark:border-ink-border/80">
-          <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">04</span>
-          <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
-            Honours &amp; <em class="italic">Achievements</em>
+          <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
+            Achievements
           </h2>
         </div>
 
@@ -1097,8 +1146,7 @@
     <section id="certifications" data-page="certifications" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="mb-10 border-b border-paper-border/80 pb-6 dark:border-ink-border/80">
-          <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">05</span>
-          <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
+          <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
             Certifications
           </h2>
         </div>
@@ -1284,9 +1332,8 @@
     <section id="contact" data-page="contact" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 border-b border-paper-border/80 pb-6 dark:border-ink-border/80">
-          <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">06</span>
-          <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
-            References &amp; <em class="italic">Contact</em>
+          <h2 class="font-serif text-3xl tracking-tight text-ink sm:text-4xl dark:text-[#EBF0EC]">
+            References &amp; Contact
           </h2>
         </div>
 
@@ -1451,13 +1498,13 @@
         yearEl.textContent = new Date().getFullYear();
       }
 
-      // 2. Paper / Ink Theme Toggle
+      // 2. Light / Dark Mode Icon Toggle
       const themeToggle = document.getElementById('theme-toggle');
-      const themeLabel = document.getElementById('theme-label');
       function syncThemeUI() {
         const isDark = root.classList.contains('dark');
-        if (themeLabel) {
-          themeLabel.textContent = isDark ? 'Paper' : 'Ink';
+        if (themeToggle) {
+          themeToggle.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+          themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
         }
       }
       syncThemeUI();
@@ -1693,18 +1740,13 @@
         });
       });
 
-      // 8. Print / Save PDF (temporarily switch to clean Paper light mode & show all projects)
+      // 8. Print / Save PDF (preserves active Light / Dark theme color & shows all projects)
       let isPrintPrepared = false;
-      let wasDarkBeforePrint = false;
       let hiddenProjectsBeforePrint = [];
 
       function prepareForPrint() {
         if (isPrintPrepared) return;
         isPrintPrepared = true;
-        wasDarkBeforePrint = root.classList.contains('dark');
-        if (wasDarkBeforePrint) {
-          root.classList.remove('dark');
-        }
         hiddenProjectsBeforePrint = [];
         projectCards.forEach(function (card) {
           if (card.classList.contains('hidden')) {
@@ -1717,10 +1759,6 @@
       function restoreAfterPrint() {
         if (!isPrintPrepared) return;
         isPrintPrepared = false;
-        if (wasDarkBeforePrint) {
-          root.classList.add('dark');
-          wasDarkBeforePrint = false;
-        }
         hiddenProjectsBeforePrint.forEach(function (card) {
           card.classList.add('hidden');
         });

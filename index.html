@@ -127,13 +127,16 @@
         </a>
       </div>
 
-      <nav class="hidden items-center gap-1 md:flex" aria-label="Primary">
-        <a href="#home" class="nav-link rounded-full bg-stone-200/70 px-3 py-1.5 text-sm font-medium text-ink transition-colors hover:bg-stone-200/60 dark:bg-stone-800/80 dark:text-[#F2EFE9] dark:hover:bg-stone-800/70">Home</a>
-        <a href="#projects" class="nav-link rounded-full px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Projects</a>
-        <a href="#experience" class="nav-link rounded-full px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Experience</a>
-        <a href="#education" class="nav-link rounded-full px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Education</a>
-        <a href="#skills" class="nav-link rounded-full px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Skills</a>
-        <a href="#contact" class="nav-link rounded-full px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Contact</a>
+      <nav class="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
+        <a href="#home" class="nav-link rounded-full bg-stone-200/70 px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-stone-200/60 xl:text-[13px] dark:bg-stone-800/80 dark:text-[#F2EFE9] dark:hover:bg-stone-800/70">Home</a>
+        <a href="#projects" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Projects</a>
+        <a href="#experience" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Experience</a>
+        <a href="#education" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Education</a>
+        <a href="#skills" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Skills</a>
+        <a href="#achievements" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Achievements</a>
+        <a href="#certifications" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Certifications</a>
+        <a href="#photography" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Photography</a>
+        <a href="#contact" class="nav-link rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-600 transition-colors hover:bg-stone-200/60 hover:text-ink xl:text-[13px] dark:text-stone-400 dark:hover:bg-stone-800/70 dark:hover:text-[#F2EFE9]">Contact</a>
       </nav>
 
       <div class="flex items-center gap-2">
@@ -142,7 +145,7 @@
           <span id="theme-label">Ink</span>
         </button>
 
-        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" class="inline-flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-full border border-paper-border bg-paper-card md:hidden dark:border-ink-border dark:bg-ink-card">
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" class="inline-flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-full border border-paper-border bg-paper-card lg:hidden dark:border-ink-border dark:bg-ink-card">
           <span class="block h-0.5 w-4 rounded-full bg-ink transition-transform dark:bg-[#F2EFE9]"></span>
           <span class="block h-0.5 w-4 rounded-full bg-ink transition-transform dark:bg-[#F2EFE9]"></span>
         </button>
@@ -150,14 +153,17 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-nav" hidden class="border-t border-paper-border bg-paper-card md:hidden dark:border-ink-border dark:bg-ink-card">
+    <div id="mobile-nav" hidden class="border-t border-paper-border bg-paper-card lg:hidden dark:border-ink-border dark:bg-ink-card">
       <div class="mx-auto flex max-w-6xl flex-col divide-y divide-paper-border/70 px-5 py-2 dark:divide-ink-border/70">
         <a href="#home" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">01 · Home</a>
         <a href="#projects" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">02 · Projects</a>
         <a href="#experience" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">03 · Experience</a>
         <a href="#education" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">04 · Education</a>
-        <a href="#skills" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">05 · Skills &amp; Certifications</a>
-        <a href="#contact" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">06 · References &amp; Contact</a>
+        <a href="#skills" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">05 · Skills</a>
+        <a href="#achievements" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">06 · Achievements</a>
+        <a href="#certifications" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">07 · Certifications</a>
+        <a href="#photography" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">08 · Photography</a>
+        <a href="#contact" class="mobile-link py-3 font-mono text-xs tracking-wide text-stone-700 hover:text-accent dark:text-stone-300 dark:hover:text-accent-dark">09 · References &amp; Contact</a>
       </div>
     </div>
   </header>
@@ -641,7 +647,7 @@
       </div>
     </section>
 
-    <!-- 05 / SKILLS, CERTIFICATIONS & ACHIEVEMENTS -->
+    <!-- 05 / SKILLS -->
     <section id="skills" data-page="skills" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 flex flex-col justify-between gap-3 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
@@ -651,7 +657,7 @@
               Technical <em class="italic">Specification</em>
             </h2>
           </div>
-          <p class="text-sm text-stone-600 dark:text-stone-400">Tools, languages, certifications, and recognitions.</p>
+          <p class="text-sm text-stone-600 dark:text-stone-400">Languages, frameworks, databases, and engineering tools.</p>
         </div>
 
         <!-- Clean Engineering Spec Sheet -->
@@ -712,75 +718,351 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Two-Column Honours + Certifications -->
-        <div class="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-          <div class="reveal rounded-2xl border border-paper-border bg-paper-card p-6 sm:p-7 shadow-sm dark:border-ink-border dark:bg-ink-card">
-            <h3 class="border-b border-paper-border pb-3 font-serif text-2xl text-ink dark:border-ink-border dark:text-[#F2EFE9]">
-              Honours &amp; Achievements
-            </h3>
-            <ul class="mt-5 space-y-5">
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2022–24</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">Dean's List Awardee (All Semesters)</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Maintained consistent academic excellence throughout the Diploma in IT at Politeknik Seberang Perai.</p>
-                </div>
-              </li>
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2024</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">Distinction in Industrial Training</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Awarded top evaluation for internship performance in IT Support &amp; ERP operations at Tri-E Group.</p>
-                </div>
-              </li>
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2024</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">Final Year Project — 4th Place / Consolation Prize</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Recognized for the JSKK Online Booking System built with PHP, MySQL, and JavaScript.</p>
-                </div>
-              </li>
-            </ul>
+    <!-- 06 / ACHIEVEMENTS -->
+    <section id="achievements" data-page="achievements" hidden class="page-section py-12 sm:py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="mb-10 flex flex-col justify-between gap-3 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">05</span>
+            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
+              Honours &amp; <em class="italic">Achievements</em>
+            </h2>
           </div>
+          <p class="text-sm text-stone-600 dark:text-stone-400">Academic milestones, industrial distinction, and project awards.</p>
+        </div>
 
-          <div class="reveal rounded-2xl border border-paper-border bg-paper-card p-6 sm:p-7 shadow-sm dark:border-ink-border dark:bg-ink-card">
-            <h3 class="border-b border-paper-border pb-3 font-serif text-2xl text-ink dark:border-ink-border dark:text-[#F2EFE9]">
-              Certifications
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <article class="flex flex-col rounded-2xl border border-paper-border bg-paper-card p-6 shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
+                Academic Excellence
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2022–24</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl leading-snug text-ink dark:text-[#F2EFE9]">
+              Dean's List Awardee (All Semesters)
             </h3>
-            <ul class="mt-5 space-y-5">
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2026</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">IBM SkillsBuild — Web Development Fundamentals</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Core web architecture, frontend fundamentals, and practical web engineering concepts.</p>
-                </div>
-              </li>
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2026</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">Rakyat Digital Certifications (8 Tracks)</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Agentic AI, Generative AI, AI Fluency, AI Nation 2030, AI Safety, Cloud, CyberSAFE, and Introduction to AI.</p>
-                </div>
-              </li>
-              <li class="grid grid-cols-1 gap-1 sm:grid-cols-12 sm:gap-4">
-                <span class="font-mono text-xs text-accent sm:col-span-3 sm:pt-0.5 dark:text-accent-dark">2024</span>
-                <div class="sm:col-span-9">
-                  <strong class="block text-sm font-semibold text-ink dark:text-[#F2EFE9]">Final Year Project Diploma Certifications</strong>
-                  <p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400">Participation Certification and 4th Place Award Certification, Politeknik Seberang Perai.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
+            <p class="mt-1.5 font-mono text-xs text-stone-500 dark:text-stone-400">Politeknik Seberang Perai</p>
+            <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Maintained consistent academic excellence across every semester of the Diploma in Information Technology (Software Development), graduating with CGPA 3.63.
+            </p>
+          </article>
+
+          <article class="flex flex-col rounded-2xl border border-paper-border bg-paper-card p-6 shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full border border-emerald-700/25 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-800 dark:border-emerald-400/25 dark:text-emerald-300">
+                Industry Recognition
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2024</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl leading-snug text-ink dark:text-[#F2EFE9]">
+              Distinction in Industrial Training
+            </h3>
+            <p class="mt-1.5 font-mono text-xs text-stone-500 dark:text-stone-400">Tri-E Group · Internship</p>
+            <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Awarded top evaluation for industrial training performance in IT Support, daily ERP ServerLink administration, and structured database operations.
+            </p>
+          </article>
+
+          <article class="flex flex-col rounded-2xl border border-paper-border bg-paper-card p-6 shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full border border-paper-border bg-paper px-3 py-1 font-mono text-[11px] font-medium text-stone-700 dark:border-ink-border dark:bg-ink dark:text-stone-300">
+                Project Exhibition
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2024</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl leading-snug text-ink dark:text-[#F2EFE9]">
+              Final Year Project — 4th Place / Consolation Prize
+            </h3>
+            <p class="mt-1.5 font-mono text-xs text-stone-500 dark:text-stone-400">JSKK Online Booking System</p>
+            <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Recognized at the 2024 Diploma FYP exhibition for engineering the JSKK Online Booking System using PHP, MySQL, and JavaScript.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 06 / REFERENCES & CONTACT -->
+    <!-- 07 / CERTIFICATIONS -->
+    <section id="certifications" data-page="certifications" hidden class="page-section py-12 sm:py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="mb-10 flex flex-col justify-between gap-3 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">06</span>
+            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
+              Verified <em class="italic">Certifications</em>
+            </h2>
+          </div>
+          <p class="text-sm text-stone-600 dark:text-stone-400">Professional tracks, digital fluency, and institutional credentials.</p>
+        </div>
+
+        <div class="space-y-6">
+          <article class="rounded-2xl border border-paper-border bg-paper-card p-6 sm:p-7 shadow-sm dark:border-ink-border dark:bg-ink-card">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
+                IBM SkillsBuild
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2026</span>
+            </div>
+            <h3 class="mt-4 font-serif text-2xl sm:text-3xl text-ink dark:text-[#F2EFE9]">
+              Web Development Fundamentals
+            </h3>
+            <p class="mt-2 max-w-3xl text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Completed core web architecture, modern frontend fundamentals, and practical web engineering concepts through IBM SkillsBuild.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-paper-border bg-paper-card p-6 sm:p-7 shadow-sm dark:border-ink-border dark:bg-ink-card">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
+                Rakyat Digital · 8 Tracks
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2026</span>
+            </div>
+            <h3 class="mt-4 font-serif text-2xl sm:text-3xl text-ink dark:text-[#F2EFE9]">
+              Rakyat Digital Certifications
+            </h3>
+            <p class="mt-2 max-w-3xl text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Completed eight national digital literacy and emerging technology tracks spanning AI, cloud computing, and cybersecurity.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-paper-border/80 pt-4 dark:border-ink-border">
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">Agentic AI</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">Generative AI</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">AI Fluency</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">AI Nation 2030</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">AI Safety</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">Cloud</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">CyberSAFE</span>
+              <span class="rounded-md border border-paper-border bg-paper px-3 py-1 font-mono text-xs text-ink dark:border-ink-border dark:bg-ink dark:text-stone-200">Introduction to AI</span>
+            </div>
+          </article>
+
+          <article class="rounded-2xl border border-paper-border bg-paper-card p-6 sm:p-7 shadow-sm dark:border-ink-border dark:bg-ink-card">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-full border border-paper-border bg-paper px-3 py-1 font-mono text-[11px] font-medium text-stone-700 dark:border-ink-border dark:bg-ink dark:text-stone-300">
+                Politeknik Seberang Perai
+              </span>
+              <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2024</span>
+            </div>
+            <h3 class="mt-4 font-serif text-2xl sm:text-3xl text-ink dark:text-[#F2EFE9]">
+              Final Year Project Diploma Certifications
+            </h3>
+            <p class="mt-2 max-w-3xl text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+              Awarded both Participation Certification and 4th Place Award Certification for the Diploma Final Year Project exhibition.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / PHOTOGRAPHY ARCHIVE -->
+    <section id="photography" data-page="photography" hidden class="page-section py-12 sm:py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="mb-8 flex flex-col justify-between gap-6 border-b border-paper-border/80 pb-6 lg:flex-row lg:items-end dark:border-ink-border/80">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">07</span>
+            <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
+              Photography <em class="italic">Archive</em>
+            </h2>
+            <p class="mt-3 max-w-xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+              A personal contact sheet beyond software engineering — capturing light, events, portraits, and everyday frames.
+            </p>
+          </div>
+
+          <div class="no-print inline-flex flex-wrap gap-1.5 self-start rounded-full border border-paper-border bg-paper-card p-1 lg:self-end dark:border-ink-border dark:bg-ink-card" role="tablist" aria-label="Filter photography by category">
+            <button type="button" data-photo-filter="all" role="tab" aria-selected="true" class="photo-filter-btn rounded-full bg-ink px-3.5 py-1.5 font-mono text-xs font-medium text-paper transition dark:bg-[#F2EFE9] dark:text-ink">
+              All
+            </button>
+            <button type="button" data-photo-filter="events" role="tab" aria-selected="false" class="photo-filter-btn rounded-full px-3.5 py-1.5 font-mono text-xs font-medium text-stone-600 transition hover:text-ink dark:text-stone-400 dark:hover:text-[#F2EFE9]">
+              Events
+            </button>
+            <button type="button" data-photo-filter="street" role="tab" aria-selected="false" class="photo-filter-btn rounded-full px-3.5 py-1.5 font-mono text-xs font-medium text-stone-600 transition hover:text-ink dark:text-stone-400 dark:hover:text-[#F2EFE9]">
+              Street
+            </button>
+            <button type="button" data-photo-filter="portrait" role="tab" aria-selected="false" class="photo-filter-btn rounded-full px-3.5 py-1.5 font-mono text-xs font-medium text-stone-600 transition hover:text-ink dark:text-stone-400 dark:hover:text-[#F2EFE9]">
+              Portrait
+            </button>
+            <button type="button" data-photo-filter="landscape" role="tab" aria-selected="false" class="photo-filter-btn rounded-full px-3.5 py-1.5 font-mono text-xs font-medium text-stone-600 transition hover:text-ink dark:text-stone-400 dark:hover:text-[#F2EFE9]">
+              Landscape
+            </button>
+          </div>
+        </div>
+
+        <!-- Editorial Contact Sheet Meta Strip -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-paper-border bg-paper-card px-4 py-3 font-mono text-[11px] uppercase tracking-wider text-stone-500 dark:border-ink-border dark:bg-ink-card dark:text-stone-400">
+          <span>CONTACT SHEET · VISUAL JOURNAL</span>
+          <span>CLICK ANY PHOTO TO INSPECT FULL FRAME</span>
+        </div>
+
+        <!-- Editorial Contact Sheet Grid (Ready for photos one by one) -->
+        <div id="photo-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Frame 01 -->
+          <figure data-photo-slot="1" data-photo-category="events" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 01</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Events
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 01</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#01</span>
+            </figcaption>
+          </figure>
+
+          <!-- Frame 02 -->
+          <figure data-photo-slot="2" data-photo-category="street" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 02</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Street
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 02</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#02</span>
+            </figcaption>
+          </figure>
+
+          <!-- Frame 03 -->
+          <figure data-photo-slot="3" data-photo-category="portrait" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 03</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Portrait
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 03</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#03</span>
+            </figcaption>
+          </figure>
+
+          <!-- Frame 04 -->
+          <figure data-photo-slot="4" data-photo-category="landscape" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 04</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Landscape
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 04</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#04</span>
+            </figcaption>
+          </figure>
+
+          <!-- Frame 05 -->
+          <figure data-photo-slot="5" data-photo-category="events" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 05</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Events
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 05</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#05</span>
+            </figcaption>
+          </figure>
+
+          <!-- Frame 06 -->
+          <figure data-photo-slot="6" data-photo-category="street" class="photo-card group overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative aspect-[4/3] overflow-hidden border-b border-paper-border bg-paper-alt/80 dark:border-ink-border dark:bg-ink-alt">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div class="relative flex h-24 w-32 items-center justify-center">
+                  <span class="absolute left-0 top-0 h-3 w-3 border-l-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute right-0 top-0 h-3 w-3 border-r-2 border-t-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-stone-400/60 dark:border-stone-600"></span>
+                  <span class="font-mono text-xs tracking-widest text-stone-400 dark:text-stone-500">FRAME 06</span>
+                </div>
+                <p class="mt-2 font-mono text-[11px] text-stone-400 dark:text-stone-500">Ready for photo upload</p>
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border border-paper-border bg-paper/90 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-stone-600 backdrop-blur-sm dark:border-ink-border dark:bg-ink/90 dark:text-stone-300">
+                Street
+              </span>
+            </div>
+            <figcaption class="flex items-center justify-between gap-2 px-4 py-3.5">
+              <div>
+                <p class="text-sm font-medium text-ink dark:text-[#F2EFE9]">Untitled Frame 06</p>
+                <p class="font-mono text-[11px] text-stone-500 dark:text-stone-400">Location · Year</p>
+              </div>
+              <span class="font-mono text-[11px] text-stone-400 dark:text-stone-500">#06</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 / REFERENCES & CONTACT -->
     <section id="contact" data-page="contact" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 border-b border-paper-border/80 pb-6 dark:border-ink-border/80">
-          <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">05</span>
+          <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">08</span>
           <h2 class="mt-1 font-serif text-4xl tracking-tight text-ink sm:text-5xl dark:text-[#F2EFE9]">
             References &amp; <em class="italic">Contact</em>
           </h2>
@@ -1197,13 +1479,36 @@
         });
       }
 
-      // 9. Multi-Page View Router (Home, Projects, Experience, Education, Skills, Contact)
+      // 5b. Photography Category Filter Tabs
+      const photoFilterBtns = document.querySelectorAll('.photo-filter-btn');
+      const photoCards = document.querySelectorAll('.photo-card');
+      photoFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-photo-filter');
+          photoFilterBtns.forEach(function (b) {
+            const isSelected = b === btn;
+            b.setAttribute('aria-selected', String(isSelected));
+            activeClasses.forEach(function (c) { b.classList.toggle(c, isSelected); });
+            inactiveClasses.forEach(function (c) { b.classList.toggle(c, !isSelected); });
+          });
+          photoCards.forEach(function (card) {
+            const cat = card.getAttribute('data-photo-category');
+            const show = filter === 'all' || cat === filter;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+
+      // 9. Multi-Page View Router
       const pages = [
         { id: 'home', label: 'Home', title: 'Muhammad Danish — Software Development Portfolio' },
         { id: 'projects', label: 'Projects', title: 'Projects — Muhammad Danish' },
         { id: 'experience', label: 'Experience', title: 'Experience — Muhammad Danish' },
         { id: 'education', label: 'Education', title: 'Education — Muhammad Danish' },
-        { id: 'skills', label: 'Skills', title: 'Skills & Certifications — Muhammad Danish' },
+        { id: 'skills', label: 'Skills', title: 'Skills — Muhammad Danish' },
+        { id: 'achievements', label: 'Achievements', title: 'Achievements — Muhammad Danish' },
+        { id: 'certifications', label: 'Certifications', title: 'Certifications — Muhammad Danish' },
+        { id: 'photography', label: 'Photography', title: 'Photography Archive — Muhammad Danish' },
         { id: 'contact', label: 'Contact', title: 'References & Contact — Muhammad Danish' }
       ];
       const pageMap = {};

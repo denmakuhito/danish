@@ -92,7 +92,7 @@
     }
 
     @media print {
-      header, .no-print, #project-modal, #toast {
+      header, .no-print, #project-modal, #showcase-modal, #toast {
         display: none !important;
       }
       .page-section {
@@ -282,225 +282,228 @@
           </div>
         </div>
 
-        <div class="space-y-8">
+        <div class="grid grid-cols-1 gap-7 md:grid-cols-2">
           <!-- Project 1: IDE Finance -->
-          <article data-category="laravel" class="project-card reveal grid grid-cols-1 overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 lg:grid-cols-12 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-700">
-            <div class="flex items-center justify-center border-b border-paper-border bg-paper-alt/70 p-6 lg:col-span-5 lg:border-b-0 lg:border-r dark:border-ink-border dark:bg-ink-alt/80" aria-hidden="true">
-              <div class="w-full overflow-hidden rounded-xl border border-paper-border bg-paper-card shadow-sm dark:border-ink-border dark:bg-[#141412]">
-                <div class="flex items-center gap-2 border-b border-paper-border bg-paper-alt/80 px-3.5 py-2.5 dark:border-ink-border dark:bg-[#1D1D1A]">
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="ml-2 truncate font-mono text-[11px] text-stone-500 dark:text-stone-400">ide-finance.internal / ledger</span>
-                </div>
-                <div class="grid grid-cols-12 gap-3 p-4">
-                  <div class="col-span-3 space-y-2 border-r border-paper-border pr-3 dark:border-ink-border">
-                    <div class="h-2 w-8 rounded-full bg-stone-300 dark:bg-stone-700"></div>
-                    <div class="h-2 w-full rounded-full bg-accent dark:bg-accent-dark"></div>
-                    <div class="h-2 w-5/6 rounded-full bg-stone-200 dark:bg-stone-800"></div>
-                    <div class="h-2 w-4/6 rounded-full bg-stone-200 dark:bg-stone-800"></div>
-                  </div>
-                  <div class="col-span-9 space-y-3">
-                    <div class="grid grid-cols-2 gap-2">
-                      <div class="rounded-lg border border-paper-border bg-paper/70 p-2.5 dark:border-ink-border dark:bg-ink-card">
-                        <span class="block font-mono text-[10px] text-stone-500 dark:text-stone-400">INTEGRITY</span>
-                        <strong class="font-mono text-xs text-emerald-700 dark:text-emerald-400">VERIFIED</strong>
-                      </div>
-                      <div class="rounded-lg border border-paper-border bg-paper/70 p-2.5 dark:border-ink-border dark:bg-ink-card">
-                        <span class="block font-mono text-[10px] text-stone-500 dark:text-stone-400">ENGINE</span>
-                        <strong class="font-mono text-xs text-ink dark:text-[#F2EFE9]">LARAVEL</strong>
-                      </div>
-                    </div>
-                    <div class="overflow-hidden rounded-lg border border-paper-border font-mono text-[11px] dark:border-ink-border">
-                      <div class="grid grid-cols-12 bg-paper-alt/80 px-2.5 py-1.5 text-[10px] text-stone-500 dark:bg-[#1D1D1A] dark:text-stone-400">
-                        <span class="col-span-3">REF</span>
-                        <span class="col-span-6">MODULE</span>
-                        <span class="col-span-3 text-right">STATE</span>
-                      </div>
-                      <div class="divide-y divide-paper-border/70 dark:divide-ink-border">
-                        <div class="grid grid-cols-12 items-center px-2.5 py-1.5">
-                          <span class="col-span-3 text-stone-500">#FIN-01</span>
-                          <span class="col-span-6 truncate text-ink dark:text-stone-200">Web Components</span>
-                          <span class="col-span-3 text-right text-[10px] font-medium text-emerald-700 dark:text-emerald-400">LIVE</span>
-                        </div>
-                        <div class="grid grid-cols-12 items-center px-2.5 py-1.5">
-                          <span class="col-span-3 text-stone-500">#FIN-02</span>
-                          <span class="col-span-6 truncate text-ink dark:text-stone-200">Data Cleaning</span>
-                          <span class="col-span-3 text-right text-[10px] font-medium text-emerald-700 dark:text-emerald-400">SYNC</span>
-                        </div>
-                        <div class="grid grid-cols-12 items-center px-2.5 py-1.5">
-                          <span class="col-span-3 text-stone-500">#FIN-03</span>
-                          <span class="col-span-6 truncate text-ink dark:text-stone-200">DB Validation</span>
-                          <span class="col-span-3 text-right text-[10px] font-medium text-emerald-700 dark:text-emerald-400">PASS</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <article data-category="laravel" class="project-card group flex flex-col overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="relative h-56 overflow-hidden border-b border-paper-border bg-white sm:h-60 dark:border-ink-border">
+              <img
+                src="ide-finance.png"
+                alt="IDE Research Centre Finance System — Laporan Kewangan / Program"
+                class="open-showcase-btn h-full w-full cursor-pointer object-cover object-left-top transition duration-500 group-hover:scale-[1.03]"
+                data-showcase-src="ide-finance.png"
+                data-showcase-title="IDE Research Centre : Finance System"
+                data-showcase-url="https://office.iderc.my/login"
+              />
+              <button
+                type="button"
+                data-showcase-src="ide-finance.png"
+                data-showcase-title="IDE Research Centre : Finance System"
+                data-showcase-url="https://office.iderc.my/login"
+                class="open-showcase-btn no-print absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-ink/80 px-3 py-1.5 font-mono text-[11px] font-medium text-white shadow-md backdrop-blur-sm transition hover:bg-ink"
+              >
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  <line x1="11" y1="8" x2="11" y2="14"></line>
+                  <line x1="8" y1="11" x2="14" y2="11"></line>
+                </svg>
+                View Showcase
+              </button>
             </div>
 
-            <div class="flex flex-col justify-between p-6 sm:p-8 lg:col-span-7">
-              <div>
-                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
-                  <span class="rounded-full border border-paper-border bg-paper px-3 py-1 font-mono text-[11px] font-medium text-stone-700 dark:border-ink-border dark:bg-ink dark:text-stone-300">
-                    Part-Time Industry Project
-                  </span>
-                  <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2026 · IDE Research Centre Sdn Bhd</span>
-                </div>
-                <h3 class="font-serif text-3xl text-ink dark:text-[#F2EFE9]">IDE Finance System</h3>
-                <p class="mt-3 text-sm leading-relaxed text-stone-600 sm:text-base dark:text-stone-300">
-                  Built and maintained finance management web components and underlying application architecture for IDE Research Centre Sdn Bhd. Paired Laravel backend workflows with thorough data validation and database cleaning routines to protect financial record accuracy.
-                </p>
-
-                <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Engineered modular finance views and CRUD workflows using PHP &amp; Laravel.</span></li>
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Maintained database integrity through systematic data entry verification and cleaning.</span></li>
-                </ul>
+            <div class="flex flex-1 flex-col p-6">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
+                  Web App
+                </span>
+                <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2026</span>
               </div>
 
-              <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-paper-border/80 pt-5 dark:border-ink-border">
+              <h3 class="mt-4 font-serif text-2xl tracking-tight text-ink sm:text-[1.75rem] dark:text-[#F2EFE9]">
+                IDE Research Centre : Finance System
+              </h3>
+              <p class="mt-1 font-mono text-xs text-stone-500 dark:text-stone-400">
+                Part-Time Web Developer · IDE Research Centre Sdn Bhd
+              </p>
+
+              <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+                Built and maintained finance management web components and underlying application architecture for IDE Research Centre Sdn Bhd. Paired Laravel backend workflows with thorough data validation and database cleaning routines to protect financial record accuracy.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Engineered modular finance views and CRUD workflows using PHP &amp; Laravel.</span></li>
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Maintained database integrity through systematic data entry verification and cleaning.</span></li>
+              </ul>
+
+              <div class="mt-auto pt-6">
                 <div class="flex flex-wrap gap-1.5">
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">PHP</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">Laravel</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">MySQL</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">HTML / CSS</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">Laravel</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">PHP</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">MySQL</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">Finance</span>
                 </div>
-                <button type="button" data-project="ide-finance" class="open-modal-btn no-print inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent transition hover:underline dark:text-accent-dark">
-                  Technical notes &rarr;
-                </button>
+
+                <div class="no-print mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-paper-border/80 pt-4 dark:border-ink-border">
+                  <a
+                    href="https://office.iderc.my/login"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2 text-xs font-medium text-white shadow-sm transition hover:opacity-90 dark:bg-accent-dark dark:text-ink"
+                  >
+                    Visit Website
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                  <button type="button" data-project="ide-finance" class="open-modal-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-stone-600 transition hover:text-accent dark:text-stone-400 dark:hover:text-accent-dark">
+                    Technical notes &rarr;
+                  </button>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- Project 2: JSKK Booking System -->
-          <article data-category="laravel" class="project-card reveal grid grid-cols-1 overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 lg:grid-cols-12 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-700">
-            <div class="flex items-center justify-center border-b border-paper-border bg-paper-alt/70 p-6 lg:col-span-5 lg:border-b-0 lg:border-r dark:border-ink-border dark:bg-ink-alt/80" aria-hidden="true">
+          <article data-category="laravel" class="project-card flex flex-col overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="flex h-56 items-center justify-center border-b border-paper-border bg-paper-alt/70 p-5 sm:h-60 dark:border-ink-border dark:bg-ink-alt/80" aria-hidden="true">
               <div class="w-full overflow-hidden rounded-xl border border-paper-border bg-paper-card shadow-sm dark:border-ink-border dark:bg-[#141412]">
-                <div class="flex items-center gap-2 border-b border-paper-border bg-paper-alt/80 px-3.5 py-2.5 dark:border-ink-border dark:bg-[#1D1D1A]">
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-300 dark:bg-stone-700"></span>
-                  <span class="ml-2 truncate font-mono text-[11px] text-stone-500 dark:text-stone-400">jskk-booking.psp / auth &amp; slots</span>
+                <div class="flex items-center gap-2 border-b border-paper-border bg-paper-alt/80 px-3 py-2 dark:border-ink-border dark:bg-[#1D1D1A]">
+                  <span class="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-700"></span>
+                  <span class="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-700"></span>
+                  <span class="h-2 w-2 rounded-full bg-stone-300 dark:bg-stone-700"></span>
+                  <span class="ml-1.5 truncate font-mono text-[10px] text-stone-500 dark:text-stone-400">jskk-booking.psp / auth &amp; slots</span>
                 </div>
-                <div class="space-y-4 p-4">
+                <div class="space-y-3 p-3.5">
                   <div class="flex items-start justify-between gap-2">
                     <div>
-                      <span class="block font-mono text-[10px] tracking-wider text-accent dark:text-accent-dark">FINAL YEAR PROJECT · 4TH PLACE</span>
-                      <div class="mt-0.5 text-sm font-semibold text-ink dark:text-[#F2EFE9]">JSKK Facility Reservation</div>
+                      <span class="block font-mono text-[9px] tracking-wider text-accent dark:text-accent-dark">FINAL YEAR PROJECT · 4TH PLACE</span>
+                      <div class="mt-0.5 text-xs font-semibold text-ink dark:text-[#F2EFE9]">JSKK Facility Reservation</div>
                     </div>
-                    <span class="shrink-0 rounded-full border border-emerald-700/25 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-800 dark:border-emerald-400/25 dark:text-emerald-300">
+                    <span class="shrink-0 rounded-full border border-emerald-700/25 bg-emerald-500/10 px-2 py-0.5 font-mono text-[9px] font-medium text-emerald-800 dark:border-emerald-400/25 dark:text-emerald-300">
                       AUTH · SECURED
                     </span>
                   </div>
 
-                  <div class="grid grid-cols-2 gap-2 font-mono text-[11px]">
-                    <div class="rounded-lg border border-paper-border bg-paper-alt/80 px-3 py-2 text-stone-500 line-through dark:border-ink-border dark:bg-[#1C1C19] dark:text-stone-500">
+                  <div class="grid grid-cols-2 gap-1.5 font-mono text-[10px]">
+                    <div class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1.5 text-stone-500 line-through dark:border-ink-border dark:bg-[#1C1C19] dark:text-stone-500">
                       09:00 · Booked
                     </div>
-                    <div class="rounded-lg border border-emerald-700/30 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-800 dark:border-emerald-400/30 dark:text-emerald-300">
+                    <div class="rounded-md border border-emerald-700/30 bg-emerald-500/10 px-2.5 py-1.5 font-medium text-emerald-800 dark:border-emerald-400/30 dark:text-emerald-300">
                       11:00 · Available
                     </div>
-                    <div class="rounded-lg border border-emerald-700/30 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-800 dark:border-emerald-400/30 dark:text-emerald-300">
+                    <div class="rounded-md border border-emerald-700/30 bg-emerald-500/10 px-2.5 py-1.5 font-medium text-emerald-800 dark:border-emerald-400/30 dark:text-emerald-300">
                       14:00 · Available
                     </div>
-                    <div class="rounded-lg border border-paper-border bg-paper-alt/80 px-3 py-2 text-stone-500 line-through dark:border-ink-border dark:bg-[#1C1C19] dark:text-stone-500">
+                    <div class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1.5 text-stone-500 line-through dark:border-ink-border dark:bg-[#1C1C19] dark:text-stone-500">
                       16:00 · Booked
                     </div>
-                  </div>
-
-                  <div class="flex items-center justify-between border-t border-paper-border pt-2.5 font-mono text-[10px] text-stone-500 dark:border-ink-border dark:text-stone-400">
-                    <span>MySQL Session Store</span>
-                    <span>Role Validation</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div class="flex flex-col justify-between p-6 sm:p-8 lg:col-span-7">
-              <div>
-                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
-                  <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
-                    Diploma FYP · 4th Place Award
-                  </span>
-                  <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2024 · Politeknik Seberang Perai</span>
-                </div>
-                <h3 class="font-serif text-3xl text-ink dark:text-[#F2EFE9]">JSKK Online Booking System</h3>
-                <p class="mt-3 text-sm leading-relaxed text-stone-600 sm:text-base dark:text-stone-300">
-                  Final Year Project replacing manual facility scheduling with an online booking platform. Designed around a clear, responsive user interface and secure authentication flow backed by PHP and MySQL.
-                </p>
-
-                <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Implemented secure login authentication and structured booking validation in PHP &amp; MySQL.</span></li>
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Recognized with 4th Place / Consolation Prize at the 2024 Diploma FYP exhibition.</span></li>
-                </ul>
+            <div class="flex flex-1 flex-col p-6">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-[11px] font-medium text-accent dark:border-accent-dark/30 dark:bg-accent-dark/15 dark:text-accent-dark">
+                  Web App · 4th Place FYP
+                </span>
+                <span class="font-mono text-xs text-stone-500 dark:text-stone-400">2024</span>
               </div>
 
-              <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-paper-border/80 pt-5 dark:border-ink-border">
+              <h3 class="mt-4 font-serif text-2xl tracking-tight text-ink sm:text-[1.75rem] dark:text-[#F2EFE9]">
+                JSKK Online Booking System
+              </h3>
+              <p class="mt-1 font-mono text-xs text-stone-500 dark:text-stone-400">
+                Diploma FYP · Politeknik Seberang Perai
+              </p>
+
+              <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+                Final Year Project replacing manual facility scheduling with an online booking platform. Designed around a clear, responsive user interface and secure authentication flow backed by PHP and MySQL.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Implemented secure login authentication and structured booking validation in PHP &amp; MySQL.</span></li>
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Recognized with 4th Place / Consolation Prize at the 2024 Diploma FYP exhibition.</span></li>
+              </ul>
+
+              <div class="mt-auto pt-6">
                 <div class="flex flex-wrap gap-1.5">
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">PHP</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">MySQL</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">JavaScript</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">HTML / CSS</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">PHP</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">MySQL</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">JavaScript</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">HTML / CSS</span>
                 </div>
-                <button type="button" data-project="jskk-booking" class="open-modal-btn no-print inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent transition hover:underline dark:text-accent-dark">
-                  Technical notes &rarr;
-                </button>
+
+                <div class="no-print mt-5 flex items-center justify-between border-t border-paper-border/80 pt-4 dark:border-ink-border">
+                  <button type="button" data-project="jskk-booking" class="open-modal-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent transition hover:underline dark:text-accent-dark">
+                    Technical notes &rarr;
+                  </button>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- Project 3: Game Centre Booking System (C++) -->
-          <article data-category="cpp" class="project-card reveal grid grid-cols-1 overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 lg:grid-cols-12 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-700">
-            <div class="flex items-center justify-center border-b border-paper-border bg-paper-alt/70 p-6 lg:col-span-5 lg:border-b-0 lg:border-r dark:border-ink-border dark:bg-ink-alt/80" aria-hidden="true">
+          <article data-category="cpp" class="project-card flex flex-col overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-sm transition hover:border-stone-400/80 dark:border-ink-border dark:bg-ink-card dark:hover:border-stone-600">
+            <div class="flex h-56 items-center justify-center border-b border-paper-border bg-paper-alt/70 p-5 sm:h-60 dark:border-ink-border dark:bg-ink-alt/80" aria-hidden="true">
               <div class="w-full overflow-hidden rounded-xl border border-stone-800 bg-[#141413] text-stone-200 shadow-md">
-                <div class="flex items-center gap-2 border-b border-stone-800 bg-[#1D1D1B] px-3.5 py-2.5">
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-600"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-600"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-stone-600"></span>
-                  <span class="ml-2 truncate font-mono text-[11px] text-stone-400">workshop1_booking.exe</span>
+                <div class="flex items-center gap-2 border-b border-stone-800 bg-[#1D1D1B] px-3 py-2">
+                  <span class="h-2 w-2 rounded-full bg-stone-600"></span>
+                  <span class="h-2 w-2 rounded-full bg-stone-600"></span>
+                  <span class="h-2 w-2 rounded-full bg-stone-600"></span>
+                  <span class="ml-1.5 truncate font-mono text-[10px] text-stone-400">workshop1_booking.exe</span>
                 </div>
-                <div class="space-y-1.5 p-4 font-mono text-[11.5px] leading-relaxed">
+                <div class="space-y-1 p-3.5 font-mono text-[11px] leading-relaxed">
                   <div><span class="text-accent-dark">&gt;</span> GAME CENTRE BOOKING SYSTEM v1.0</div>
-                  <div class="text-stone-600">====================================</div>
+                  <div class="text-stone-600">==================================</div>
                   <div class="text-stone-300">[1] Authenticate Operator / Member</div>
                   <div class="text-stone-300">[2] Reserve Station &amp; Time Slot</div>
                   <div class="text-stone-300">[3] View Active Queue &amp; Billing</div>
-                  <div class="pt-1 text-emerald-400">
-                    <span class="text-accent-dark">&gt;</span> Select option: 2<span class="cursor-blink ml-1 inline-block h-3.5 w-2 align-middle bg-emerald-400"></span>
+                  <div class="pt-0.5 text-emerald-400">
+                    <span class="text-accent-dark">&gt;</span> Select option: 2<span class="cursor-blink ml-1 inline-block h-3 w-1.5 align-middle bg-emerald-400"></span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div class="flex flex-col justify-between p-6 sm:p-8 lg:col-span-7">
-              <div>
-                <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
-                  <span class="rounded-full border border-paper-border bg-paper px-3 py-1 font-mono text-[11px] font-medium text-stone-700 dark:border-ink-border dark:bg-ink dark:text-stone-300">
-                    University Workshop 1
-                  </span>
-                  <span class="font-mono text-xs text-stone-500 dark:text-stone-400">UTeM · Software Development</span>
-                </div>
-                <h3 class="font-serif text-3xl text-ink dark:text-[#F2EFE9]">Game Centre Booking System</h3>
-                <p class="mt-3 text-sm leading-relaxed text-stone-600 sm:text-base dark:text-stone-300">
-                  Structured terminal-based reservation system developed in C++ for UTeM Workshop 1. Focused on reliable input handling, structured menu navigation, and security-conscious user controls inside a console environment.
-                </p>
-
-                <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Built clean, readable terminal UI workflows for managing game centre reservations.</span></li>
-                  <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Implemented secure verification checks and structured C++ program modules.</span></li>
-                </ul>
+            <div class="flex flex-1 flex-col p-6">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full border border-paper-border bg-paper px-3 py-1 font-mono text-[11px] font-medium text-stone-700 dark:border-ink-border dark:bg-ink dark:text-stone-300">
+                  Console App
+                </span>
+                <span class="font-mono text-xs text-stone-500 dark:text-stone-400">UTeM</span>
               </div>
 
-              <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-paper-border/80 pt-5 dark:border-ink-border">
+              <h3 class="mt-4 font-serif text-2xl tracking-tight text-ink sm:text-[1.75rem] dark:text-[#F2EFE9]">
+                Game Centre Booking System
+              </h3>
+              <p class="mt-1 font-mono text-xs text-stone-500 dark:text-stone-400">
+                University Workshop 1 · Software Development
+              </p>
+
+              <p class="mt-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+                Structured terminal-based reservation system developed in C++ for UTeM Workshop 1. Focused on reliable input handling, structured menu navigation, and security-conscious user controls inside a console environment.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-stone-700 dark:text-stone-300">
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Built clean, readable terminal UI workflows for managing game centre reservations.</span></li>
+                <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark"></span><span>Implemented secure verification checks and structured C++ program modules.</span></li>
+              </ul>
+
+              <div class="mt-auto pt-6">
                 <div class="flex flex-wrap gap-1.5">
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">C++</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">Terminal UI</span>
-                  <span class="rounded-md bg-paper-alt px-2.5 py-1 font-mono text-xs text-stone-700 dark:bg-ink-alt dark:text-stone-300">System Logic</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">C++</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">Terminal UI</span>
+                  <span class="rounded-md border border-paper-border bg-paper-alt/80 px-2.5 py-1 font-mono text-xs text-stone-700 dark:border-ink-border dark:bg-ink-alt dark:text-stone-300">System Logic</span>
                 </div>
-                <button type="button" data-project="game-centre" class="open-modal-btn no-print inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent transition hover:underline dark:text-accent-dark">
-                  Technical notes &rarr;
-                </button>
+
+                <div class="no-print mt-5 flex items-center justify-between border-t border-paper-border/80 pt-4 dark:border-ink-border">
+                  <button type="button" data-project="game-centre" class="open-modal-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-accent transition hover:underline dark:text-accent-dark">
+                    Technical notes &rarr;
+                  </button>
+                </div>
               </div>
             </div>
           </article>
@@ -911,6 +914,26 @@
     </div>
   </div>
 
+  <!-- Image Showcase Lightbox Modal -->
+  <div id="showcase-modal" hidden role="dialog" aria-modal="true" aria-labelledby="showcase-title" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-5xl overflow-hidden rounded-2xl border border-paper-border bg-paper-card shadow-2xl dark:border-ink-border dark:bg-ink-card">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-paper-border px-5 py-3.5 dark:border-ink-border">
+        <span id="showcase-title" class="font-mono text-xs font-medium uppercase tracking-wider text-ink dark:text-[#F2EFE9]">Project Showcase</span>
+        <div class="flex items-center gap-2">
+          <a id="showcase-link" href="#" target="_blank" rel="noopener noreferrer" hidden class="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 font-mono text-[11px] font-medium text-white transition hover:opacity-90 dark:bg-accent-dark dark:text-ink">
+            Visit Website &nearr;
+          </a>
+          <button id="showcase-close" type="button" aria-label="Close showcase" class="inline-flex h-8 w-8 items-center justify-center rounded-full text-xl leading-none text-stone-500 transition hover:bg-stone-200/70 hover:text-ink dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-[#F2EFE9]">
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="max-h-[78vh] overflow-auto bg-white p-2 sm:p-4">
+        <img id="showcase-img" src="" alt="Project Screenshot Preview" class="mx-auto w-full rounded-lg object-contain" />
+      </div>
+    </div>
+  </div>
+
   <!-- Subtle Copy Toast -->
   <div id="toast" role="status" aria-live="polite" hidden class="fixed bottom-5 right-5 z-50 rounded-full bg-ink px-4 py-2.5 font-mono text-xs text-paper shadow-lg dark:bg-[#F2EFE9] dark:text-ink"></div>
 
@@ -1071,9 +1094,60 @@
           if (e.target === modal) closeModal();
         });
       }
+      // Showcase Lightbox Modal
+      const showcaseModal = document.getElementById('showcase-modal');
+      const showcaseImg = document.getElementById('showcase-img');
+      const showcaseTitle = document.getElementById('showcase-title');
+      const showcaseLink = document.getElementById('showcase-link');
+      const showcaseClose = document.getElementById('showcase-close');
+
+      function openShowcase(src, title, url) {
+        if (!showcaseModal || !showcaseImg) return;
+        showcaseImg.src = src;
+        showcaseImg.alt = title || 'Project Screenshot Preview';
+        if (showcaseTitle) showcaseTitle.textContent = title || 'Project Showcase';
+        if (showcaseLink) {
+          if (url) {
+            showcaseLink.href = url;
+            showcaseLink.hidden = false;
+          } else {
+            showcaseLink.hidden = true;
+          }
+        }
+        showcaseModal.hidden = false;
+        showcaseModal.classList.remove('hidden');
+        showcaseModal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function closeShowcase() {
+        if (!showcaseModal) return;
+        showcaseModal.hidden = true;
+        showcaseModal.classList.add('hidden');
+        showcaseModal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      document.querySelectorAll('.open-showcase-btn').forEach(function (el) {
+        el.addEventListener('click', function () {
+          openShowcase(
+            el.getAttribute('data-showcase-src'),
+            el.getAttribute('data-showcase-title'),
+            el.getAttribute('data-showcase-url')
+          );
+        });
+      });
+      if (showcaseClose) showcaseClose.addEventListener('click', closeShowcase);
+      if (showcaseModal) {
+        showcaseModal.addEventListener('click', function (e) {
+          if (e.target === showcaseModal) closeShowcase();
+        });
+      }
+
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
           closeModal();
+          closeShowcase();
           if (mobileNav && !mobileNav.hidden) {
             mobileNav.hidden = true;
             if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');

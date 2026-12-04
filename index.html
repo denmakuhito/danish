@@ -125,10 +125,6 @@
           </span>
           <span class="text-sm font-medium tracking-tight text-ink dark:text-[#F2EFE9]">Muhammad Danish</span>
         </a>
-        <span class="hidden text-stone-400 dark:text-stone-600 sm:inline" aria-hidden="true">/</span>
-        <span id="live-clock" title="Local time in Puchong, Selangor" class="hidden font-mono text-xs text-stone-500 dark:text-stone-400 sm:inline">
-          MYT --:--
-        </span>
       </div>
 
       <nav class="hidden items-center gap-1 md:flex" aria-label="Primary">
@@ -936,27 +932,7 @@
         yearEl.textContent = new Date().getFullYear();
       }
 
-      // 2. Live Malaysia Time (MYT) Clock
-      const clockEl = document.getElementById('live-clock');
-      function updateClock() {
-        if (!clockEl) return;
-        try {
-          const now = new Date();
-          const formatted = new Intl.DateTimeFormat('en-GB', {
-            timeZone: 'Asia/Kuala_Lumpur',
-            hour: '2-digit',
-            minute: '2-digit',
-            hour12: false,
-          }).format(now);
-          clockEl.textContent = 'MYT ' + formatted;
-        } catch (e) {
-          clockEl.textContent = 'MYT';
-        }
-      }
-      updateClock();
-      setInterval(updateClock, 30000);
-
-      // 3. Paper / Ink Theme Toggle
+      // 2. Paper / Ink Theme Toggle
       const themeToggle = document.getElementById('theme-toggle');
       const themeLabel = document.getElementById('theme-label');
       function syncThemeUI() {

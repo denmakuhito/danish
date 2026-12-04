@@ -1868,7 +1868,7 @@
         });
       });
 
-      // 8. Print / Save PDF (clean white paper with soft sage theme accents, filename "Resume", & show all projects)
+      // 8. Print / Save PDF (clean white paper with soft sage theme accents, title "Muhammad Danish — Portfolio", & show all projects)
       let isPrintPrepared = false;
       let wasDarkBeforePrint = false;
       let titleBeforePrint = '';
@@ -1878,7 +1878,7 @@
         if (isPrintPrepared) return;
         isPrintPrepared = true;
         titleBeforePrint = document.title;
-        document.title = 'Resume';
+        document.title = 'Muhammad Danish — Portfolio';
         wasDarkBeforePrint = root.classList.contains('dark');
         if (wasDarkBeforePrint) {
           root.classList.remove('dark');

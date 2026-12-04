@@ -91,21 +91,294 @@
       }
     }
 
+    @page {
+      size: A4 portrait;
+      margin: 12mm 14mm;
+    }
+
     @media print {
-      header, .no-print, #project-modal, #showcase-modal, #toast {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        box-shadow: none !important;
+      }
+
+      header,
+      footer,
+      .no-print,
+      #project-modal,
+      #showcase-modal,
+      #toast {
         display: none !important;
       }
-      .page-section {
-        display: block !important;
-      }
+
+      html,
       body {
         background: #ffffff !important;
-        color: #111111 !important;
+        color: #141412 !important;
+        font-size: 11px !important;
+        line-height: 1.45 !important;
       }
-      section {
-        padding-top: 1.5rem !important;
-        padding-bottom: 1.5rem !important;
+
+      .page-section {
+        display: block !important;
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        padding: 0 0 18px 0 !important;
+        border: none !important;
+      }
+
+      .page-section > div {
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+
+      h1 {
+        font-size: 2.4rem !important;
+        line-height: 1.05 !important;
+      }
+
+      h2 {
+        font-size: 1.85rem !important;
+        line-height: 1.1 !important;
+        break-after: avoid;
+      }
+
+      h3 {
+        font-size: 1.15rem !important;
+        line-height: 1.2 !important;
+        break-after: avoid;
+      }
+
+      article,
+      aside,
+      figure {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+        background: #ffffff !important;
+        border-color: #dcd7ce !important;
+      }
+
+      /* Page 1: Home Hero 2-column editorial layout */
+      #home .mb-10 {
+        margin-bottom: 14px !important;
+        padding-bottom: 8px !important;
+      }
+      #home .grid.lg\:grid-cols-12 {
+        display: grid !important;
+        grid-template-columns: 1.08fr 0.92fr !important;
+        gap: 20px !important;
+        align-items: start !important;
+      }
+      #home aside {
+        padding: 14px !important;
+      }
+      #home aside img {
+        height: 76px !important;
+        width: 62px !important;
+      }
+      #home dl > div {
+        display: grid !important;
+        grid-template-columns: 105px 1fr !important;
+        gap: 8px !important;
+        padding-top: 6px !important;
+        padding-bottom: 6px !important;
+      }
+
+      /* Projects: clean 2-column grid */
+      #projects {
+        border-top: 1px solid #dcd7ce !important;
+        padding-top: 14px !important;
+      }
+      #projects > div > div:first-child {
+        margin-bottom: 14px !important;
+        padding-bottom: 10px !important;
+      }
+      #projects .grid.md\:grid-cols-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+      }
+      #projects .project-card > div:first-child {
+        height: 135px !important;
+      }
+      #projects .project-card > div:last-child {
+        padding: 14px !important;
+      }
+      #projects .project-card ul {
+        margin-top: 8px !important;
+      }
+      #projects .project-card .pt-6 {
+        padding-top: 10px !important;
+      }
+
+      /* Work Experience: clean stacked header + horizontal logo cards */
+      #experience {
+        border-top: 1px solid #dcd7ce !important;
+        padding-top: 14px !important;
+      }
+      #experience .grid.lg\:grid-cols-12 {
+        display: block !important;
+      }
+      #experience .lg\:sticky {
+        position: static !important;
+        margin-bottom: 12px !important;
+        break-after: avoid !important;
+      }
+      #experience .space-y-6 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+      }
+      #experience article {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: flex-start !important;
+        gap: 14px !important;
+        padding: 12px 14px !important;
+      }
+      #experience article > div:first-child {
+        height: 56px !important;
+        width: 56px !important;
+      }
+      #experience article ul {
+        margin-top: 8px !important;
+      }
+
+      /* Education: clean section + compact 2-up graduation photos */
+      #education {
+        border-top: 1px solid #dcd7ce !important;
+        padding-top: 14px !important;
+      }
+      #education .grid.lg\:grid-cols-12 {
+        display: block !important;
+      }
+      #education .lg\:sticky {
+        position: static !important;
+        margin-bottom: 12px !important;
+        break-after: avoid !important;
+      }
+      #education .grid.lg\:col-span-8 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+      }
+      #education article {
+        padding: 14px !important;
+      }
+      #education article .grid.sm\:grid-cols-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+        margin-top: 10px !important;
+      }
+      #education article .aspect-\[4\/5\] {
+        aspect-ratio: auto !important;
+        height: 165px !important;
+      }
+
+      /* Achievements: symmetrical 2x2 grid */
+      #achievements {
+        border-top: 1px solid #dcd7ce !important;
+        padding-top: 14px !important;
+      }
+      #achievements .mb-10 {
+        margin-bottom: 12px !important;
+        padding-bottom: 8px !important;
+        break-after: avoid !important;
+      }
+      #achievements .grid.md\:grid-cols-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+      }
+      #achievements article > div:first-child {
+        height: 145px !important;
+      }
+      #achievements article > div:last-child {
+        padding: 12px 14px !important;
+      }
+      #achievements article p.mt-4 {
+        margin-top: 6px !important;
+      }
+
+      /* Certifications: compact IBM + 4x2 Rakyat Digital + 2-col FYP */
+      #certifications {
+        border-top: 1px solid #dcd7ce !important;
+        padding-top: 14px !important;
+      }
+      #certifications .mb-10 {
+        margin-bottom: 12px !important;
+        padding-bottom: 8px !important;
+        break-after: avoid !important;
+      }
+      #certifications .space-y-8 {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 14px !important;
+      }
+      #certifications article.lg\:grid-cols-12 {
+        display: grid !important;
+        grid-template-columns: 210px 1fr !important;
+      }
+      #certifications article.lg\:grid-cols-12 > div:first-child {
+        height: 148px !important;
+        border-bottom: 0 !important;
+        border-right: 1px solid #dcd7ce !important;
+      }
+      #certifications article.lg\:grid-cols-12 > div:last-child {
+        padding: 14px !important;
+      }
+      #certifications article:not(.lg\:grid-cols-12) {
+        padding: 14px !important;
+      }
+      #certifications .lg\:grid-cols-4 {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        margin-top: 10px !important;
+        padding-top: 10px !important;
+      }
+      #certifications .lg\:grid-cols-4 figcaption {
+        padding: 5px 6px !important;
+        font-size: 9px !important;
+        line-height: 1.25 !important;
+      }
+      #certifications .sm\:grid-cols-2:not(.lg\:grid-cols-4) {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        margin-top: 10px !important;
+        padding-top: 10px !important;
+      }
+      #certifications .h-72 {
+        height: 180px !important;
+      }
+
+      /* Contact & Academic References: clean 2-column footer page */
+      #contact {
+        padding-top: 16px !important;
         break-inside: avoid;
+      }
+      #contact .mb-10 {
+        margin-bottom: 12px !important;
+        padding-bottom: 8px !important;
+      }
+      #contact .grid.lg\:grid-cols-12 {
+        display: grid !important;
+        grid-template-columns: 1.15fr 0.85fr !important;
+        gap: 18px !important;
+      }
+      #contact .divide-y > div {
+        display: grid !important;
+        grid-template-columns: 75px 1fr !important;
+        padding-top: 7px !important;
+        padding-bottom: 7px !important;
+      }
+      #contact article {
+        padding: 12px !important;
       }
     }
   </style>
@@ -1420,10 +1693,47 @@
         });
       });
 
-      // 8. Print / Save PDF
+      // 8. Print / Save PDF (temporarily switch to clean Paper light mode & show all projects)
+      let isPrintPrepared = false;
+      let wasDarkBeforePrint = false;
+      let hiddenProjectsBeforePrint = [];
+
+      function prepareForPrint() {
+        if (isPrintPrepared) return;
+        isPrintPrepared = true;
+        wasDarkBeforePrint = root.classList.contains('dark');
+        if (wasDarkBeforePrint) {
+          root.classList.remove('dark');
+        }
+        hiddenProjectsBeforePrint = [];
+        projectCards.forEach(function (card) {
+          if (card.classList.contains('hidden')) {
+            hiddenProjectsBeforePrint.push(card);
+            card.classList.remove('hidden');
+          }
+        });
+      }
+
+      function restoreAfterPrint() {
+        if (!isPrintPrepared) return;
+        isPrintPrepared = false;
+        if (wasDarkBeforePrint) {
+          root.classList.add('dark');
+          wasDarkBeforePrint = false;
+        }
+        hiddenProjectsBeforePrint.forEach(function (card) {
+          card.classList.add('hidden');
+        });
+        hiddenProjectsBeforePrint = [];
+      }
+
+      window.addEventListener('beforeprint', prepareForPrint);
+      window.addEventListener('afterprint', restoreAfterPrint);
+
       const printBtn = document.getElementById('print-btn');
       if (printBtn) {
         printBtn.addEventListener('click', function () {
+          prepareForPrint();
           window.print();
         });
       }

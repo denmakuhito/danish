@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -71,21 +71,23 @@
       animation: blink 1s step-end infinite;
     }
 
-    .reveal {
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    @keyframes pageEnter {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    .page-enter {
+      animation: pageEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
+      .page-enter {
+        animation: none;
       }
     }
 
@@ -93,13 +95,12 @@
       header, .no-print, #project-modal, #toast {
         display: none !important;
       }
+      .page-section {
+        display: block !important;
+      }
       body {
         background: #ffffff !important;
         color: #111111 !important;
-      }
-      .reveal {
-        opacity: 1 !important;
-        transform: none !important;
       }
       section {
         padding-top: 1.5rem !important;
@@ -109,7 +110,7 @@
     }
   </style>
 </head>
-<body class="bg-paper text-ink dark:bg-ink dark:text-[#F2EFE9] font-sans antialiased selection:bg-accent/20 selection:text-accent dark:selection:bg-accent-dark/30 dark:selection:text-accent-dark transition-colors duration-300">
+<body class="flex min-h-screen flex-col bg-paper text-ink dark:bg-ink dark:text-[#F2EFE9] font-sans antialiased selection:bg-accent/20 selection:text-accent dark:selection:bg-accent-dark/30 dark:selection:text-accent-dark transition-colors duration-300">
   <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-paper dark:focus:bg-paper dark:focus:text-ink">
     Skip to main content
   </a>
@@ -165,9 +166,9 @@
     </div>
   </header>
 
-  <main>
+  <main class="flex-1">
     <!-- 01 / HOME HERO -->
-    <section id="home" class="border-b border-paper-border/80 py-14 sm:py-20 lg:py-24 dark:border-ink-border/80">
+    <section id="home" data-page="home" class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-paper-border/80 pb-5 dark:border-ink-border/80">
           <span class="inline-flex items-center gap-2.5 rounded-full border border-emerald-700/20 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-800 dark:border-emerald-400/20 dark:bg-emerald-400/10 dark:text-emerald-300">
@@ -198,7 +199,7 @@
             <div class="no-print mt-8 flex flex-wrap items-center gap-3">
               <a href="#projects" class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper transition hover:bg-stone-800 dark:bg-[#F2EFE9] dark:text-ink dark:hover:bg-stone-200">
                 Explore Projects
-                <span aria-hidden="true">&darr;</span>
+                <span aria-hidden="true">&rarr;</span>
               </a>
               <a href="https://www.linkedin.com/in/muhammad-danish-7a29152ab/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-paper-border bg-paper-card px-5 py-2.5 text-sm font-medium text-ink transition hover:border-stone-400 dark:border-ink-border dark:bg-ink-card dark:text-[#F2EFE9] dark:hover:border-stone-600">
                 LinkedIn Profile
@@ -270,7 +271,7 @@
     </section>
 
     <!-- 02 / SELECTED PROJECTS -->
-    <section id="projects" class="py-16 sm:py-24">
+    <section id="projects" data-page="projects" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-12 flex flex-col justify-between gap-6 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
           <div>
@@ -520,7 +521,7 @@
     </section>
 
     <!-- 03 / WORK EXPERIENCE -->
-    <section id="experience" class="border-y border-paper-border/80 bg-paper-alt/65 py-16 sm:py-24 dark:border-ink-border/80 dark:bg-ink-alt">
+    <section id="experience" data-page="experience" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div class="reveal lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
@@ -592,7 +593,7 @@
     </section>
 
     <!-- 04 / EDUCATION -->
-    <section id="education" class="py-16 sm:py-24">
+    <section id="education" data-page="education" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div class="reveal lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
@@ -650,7 +651,7 @@
     </section>
 
     <!-- 05 / SKILLS, CERTIFICATIONS & ACHIEVEMENTS -->
-    <section id="skills" class="border-y border-paper-border/80 bg-paper-alt/65 py-16 sm:py-24 dark:border-ink-border/80 dark:bg-ink-alt">
+    <section id="skills" data-page="skills" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 flex flex-col justify-between gap-3 border-b border-paper-border/80 pb-6 sm:flex-row sm:items-end dark:border-ink-border/80">
           <div>
@@ -785,7 +786,7 @@
     </section>
 
     <!-- 06 / REFERENCES & CONTACT -->
-    <section id="contact" class="py-16 sm:py-24">
+    <section id="contact" data-page="contact" hidden class="page-section py-12 sm:py-16 lg:py-20">
       <div class="mx-auto max-w-6xl px-5 sm:px-8">
         <div class="reveal mb-10 border-b border-paper-border/80 pb-6 dark:border-ink-border/80">
           <span class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark">05</span>
@@ -869,13 +870,28 @@
         </div>
       </div>
     </section>
+
+    <!-- Page Prev / Next Bar -->
+    <div id="page-pager" class="no-print mx-auto max-w-6xl px-5 pb-12 sm:px-8">
+      <div class="flex items-center justify-between gap-4 border-t border-paper-border/80 pt-6 dark:border-ink-border/80">
+        <a id="pager-prev" href="#home" hidden class="group inline-flex items-center gap-2 rounded-full border border-paper-border bg-paper-card px-4 py-2 font-mono text-xs text-stone-700 transition hover:border-stone-400 hover:text-ink dark:border-ink-border dark:bg-ink-card dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-[#F2EFE9]">
+          <span aria-hidden="true">&larr;</span>
+          <span id="pager-prev-label">Home</span>
+        </a>
+        <span class="flex-1"></span>
+        <a id="pager-next" href="#projects" hidden class="group inline-flex items-center gap-2 rounded-full border border-paper-border bg-paper-card px-4 py-2 font-mono text-xs text-stone-700 transition hover:border-stone-400 hover:text-ink dark:border-ink-border dark:bg-ink-card dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-[#F2EFE9]">
+          <span id="pager-next-label">Projects</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
   </main>
 
   <footer class="border-t border-paper-border/80 bg-paper-alt/50 py-8 dark:border-ink-border/80 dark:bg-ink-alt">
     <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 text-xs text-stone-500 sm:flex-row sm:px-8 dark:text-stone-400">
       <span>&copy; <span id="year">2026</span> Muhammad Danish Bin Ahmad Isah Hilmi</span>
       <div class="no-print flex items-center gap-4 font-mono">
-        <a href="#top" class="transition hover:text-ink dark:hover:text-[#F2EFE9]">Back to top &uarr;</a>
+        <button id="back-to-top" type="button" class="transition hover:text-ink dark:hover:text-[#F2EFE9]">Back to top &uarr;</button>
         <button id="print-btn" type="button" class="rounded-full border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink transition hover:border-stone-400 dark:border-ink-border dark:bg-ink-card dark:text-[#F2EFE9] dark:hover:border-stone-600">
           Print / Save PDF
         </button>
@@ -1139,49 +1155,128 @@
         });
       }
 
-      // 9. Scroll Reveal Animations
-      const revealEls = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.01, rootMargin: '0px 0px -10px 0px' }
-        );
-        revealEls.forEach(function (el) { observer.observe(el); });
-      } else {
-        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      // 9. Multi-Page View Router (Home, Projects, Experience, Education, Skills, Contact)
+      const pages = [
+        { id: 'home', label: 'Home', title: 'Muhammad Danish — Software Development Portfolio' },
+        { id: 'projects', label: 'Projects', title: 'Projects — Muhammad Danish' },
+        { id: 'experience', label: 'Experience', title: 'Experience — Muhammad Danish' },
+        { id: 'education', label: 'Education', title: 'Education — Muhammad Danish' },
+        { id: 'skills', label: 'Skills', title: 'Skills & Certifications — Muhammad Danish' },
+        { id: 'contact', label: 'Contact', title: 'References & Contact — Muhammad Danish' }
+      ];
+      const pageMap = {};
+      pages.forEach(function (p, i) { pageMap[p.id] = { index: i, label: p.label, title: p.title }; });
+
+      const pageSections = document.querySelectorAll('.page-section');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+      const pagerPrev = document.getElementById('pager-prev');
+      const pagerPrevLabel = document.getElementById('pager-prev-label');
+      const pagerNext = document.getElementById('pager-next');
+      const pagerNextLabel = document.getElementById('pager-next-label');
+
+      function showPage(pageId, updateHash) {
+        const targetId = pageMap[pageId] ? pageId : 'home';
+        const info = pageMap[targetId];
+
+        pageSections.forEach(function (sec) {
+          const isTarget = sec.getAttribute('data-page') === targetId;
+          sec.hidden = !isTarget;
+          sec.classList.remove('page-enter');
+          if (isTarget) {
+            void sec.offsetWidth;
+            sec.classList.add('page-enter');
+          }
+        });
+
+        navLinks.forEach(function (link) {
+          const isMatch = link.getAttribute('href') === '#' + targetId;
+          link.classList.toggle('text-ink', isMatch);
+          link.classList.toggle('dark:text-[#F2EFE9]', isMatch);
+          link.classList.toggle('bg-stone-200/70', isMatch);
+          link.classList.toggle('dark:bg-stone-800/80', isMatch);
+          link.classList.toggle('text-stone-600', !isMatch);
+          link.classList.toggle('dark:text-stone-400', !isMatch);
+          if (isMatch) {
+            link.setAttribute('aria-current', 'page');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+
+        mobileLinks.forEach(function (link) {
+          const isMatch = link.getAttribute('href') === '#' + targetId;
+          link.classList.toggle('text-accent', isMatch);
+          link.classList.toggle('dark:text-accent-dark', isMatch);
+          link.classList.toggle('font-semibold', isMatch);
+          link.classList.toggle('text-stone-700', !isMatch);
+          link.classList.toggle('dark:text-stone-300', !isMatch);
+        });
+
+        if (pagerPrev && pagerPrevLabel) {
+          const prev = pages[info.index - 1];
+          if (prev) {
+            pagerPrev.href = '#' + prev.id;
+            pagerPrevLabel.textContent = prev.label;
+            pagerPrev.hidden = false;
+          } else {
+            pagerPrev.hidden = true;
+          }
+        }
+        if (pagerNext && pagerNextLabel) {
+          const next = pages[info.index + 1];
+          if (next) {
+            pagerNext.href = '#' + next.id;
+            pagerNextLabel.textContent = next.label;
+            pagerNext.hidden = false;
+          } else {
+            pagerNext.hidden = true;
+          }
+        }
+
+        document.title = info.title;
+
+        if (updateHash && window.location.hash !== '#' + targetId) {
+          try {
+            history.pushState(null, '', '#' + targetId);
+          } catch (e) {
+            window.location.hash = targetId;
+          }
+        }
+
+        window.scrollTo({ top: 0, behavior: 'auto' });
       }
 
-      // 10. Active Nav Link Highlighting
-      const sections = document.querySelectorAll('main section[id]');
-      const navLinks = document.querySelectorAll('.nav-link');
-      if ('IntersectionObserver' in window && sections.length && navLinks.length) {
-        const navObserver = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (!entry.isIntersecting) return;
-              const id = entry.target.getAttribute('id');
-              navLinks.forEach(function (link) {
-                const isMatch = link.getAttribute('href') === '#' + id;
-                link.classList.toggle('text-ink', isMatch);
-                link.classList.toggle('dark:text-[#F2EFE9]', isMatch);
-                link.classList.toggle('bg-stone-200/70', isMatch);
-                link.classList.toggle('dark:bg-stone-800/80', isMatch);
-                link.classList.toggle('text-stone-600', !isMatch);
-                link.classList.toggle('dark:text-stone-400', !isMatch);
-              });
-            });
-          },
-          { rootMargin: '-35% 0px -55% 0px' }
-        );
-        sections.forEach(function (sec) { navObserver.observe(sec); });
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          const targetId = (link.getAttribute('href') || '').slice(1);
+          if (!pageMap[targetId]) return;
+          e.preventDefault();
+          showPage(targetId, true);
+        });
+      });
+
+      window.addEventListener('hashchange', function () {
+        const hashId = (window.location.hash || '').replace(/^#/, '');
+        showPage(hashId || 'home', false);
+      });
+
+      window.addEventListener('popstate', function () {
+        const hashId = (window.location.hash || '').replace(/^#/, '');
+        showPage(hashId || 'home', false);
+      });
+
+      // Back to top button
+      const backToTopBtn = document.getElementById('back-to-top');
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
       }
+
+      // Initialize current page from URL hash
+      const initialHash = (window.location.hash || '').replace(/^#/, '');
+      showPage(pageMap[initialHash] ? initialHash : 'home', false);
     })();
   </script>
 </body>

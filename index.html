@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Muhammad Danish — Software Development Portfolio</title>
   <meta name="description" content="Portfolio of Muhammad Danish Bin Ahmad Isah Hilmi — Computer Science (Software Development) undergraduate at UTeM, building practical web, Laravel, PHP, C++, and ERP solutions." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Clean Modern Typography: Plus Jakarta Sans + DM Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1867,14 +1868,17 @@
         });
       });
 
-      // 8. Print / Save PDF (clean white paper with soft sage theme accents & show all projects)
+      // 8. Print / Save PDF (clean white paper with soft sage theme accents, filename "Resume", & show all projects)
       let isPrintPrepared = false;
       let wasDarkBeforePrint = false;
+      let titleBeforePrint = '';
       let hiddenProjectsBeforePrint = [];
 
       function prepareForPrint() {
         if (isPrintPrepared) return;
         isPrintPrepared = true;
+        titleBeforePrint = document.title;
+        document.title = 'Resume';
         wasDarkBeforePrint = root.classList.contains('dark');
         if (wasDarkBeforePrint) {
           root.classList.remove('dark');
@@ -1891,6 +1895,10 @@
       function restoreAfterPrint() {
         if (!isPrintPrepared) return;
         isPrintPrepared = false;
+        if (titleBeforePrint) {
+          document.title = titleBeforePrint;
+          titleBeforePrint = '';
+        }
         if (wasDarkBeforePrint) {
           root.classList.add('dark');
           wasDarkBeforePrint = false;
